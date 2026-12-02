@@ -1,7 +1,7 @@
 <h2 align="center">Hi, I'm Ramazan</h2>
 
 <p align="center">
-  Business Intelligence Consultant @ BI Technology · Ankara
+  Business Intelligence Consultant @ BI Technology
 </p>
 
 <p align="center">
