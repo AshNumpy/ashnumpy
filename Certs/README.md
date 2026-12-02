@@ -2,6 +2,7 @@
   - <a href="https://www.credly.com/badges/b48e4f7b-6c0a-4a89-8029-07cb709e83fe/public_url">
     Qlik Sense Business Analyst
   </a>
+  <br>
   - <a href="https://www.credly.com/badges/8103a805-41f4-469d-a19d-53798da47c2f/public_url">
     Qlik Sense Data Architect
   </a>
